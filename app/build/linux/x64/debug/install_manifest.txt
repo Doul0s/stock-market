@@ -1,0 +1,14 @@
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/stock_market
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/packages/material_ui/shaders/ink_sparkle.frag
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/doulos/Projects/stock-market/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
