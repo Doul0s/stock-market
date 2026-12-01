@@ -32,9 +32,9 @@ GoRouter buildRouter(AuthBloc auth) => GoRouter(
         return atLogin ? null : '/login';
       },
       routes: [
-        GoRoute(path: '/login', builder: (_, __) => const LoginPage()),
-        GoRoute(path: '/market', builder: (_, __) => const MarketPage()),
-        GoRoute(path: '/wallet', builder: (_, __) => const WalletPage()),
+        GoRoute(path: '/login', builder: (context, state) => const LoginPage()),
+        GoRoute(path: '/market', builder: (context, state) => const MarketPage()),
+        GoRoute(path: '/wallet', builder: (context, state) => const WalletPage()),
         GoRoute(
           path: '/stock/:symbol',
           builder: (_, s) => HistoryPage(symbol: s.pathParameters['symbol']!),

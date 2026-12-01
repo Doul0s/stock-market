@@ -30,7 +30,7 @@ class AuthRepository {
         'hash': _hash(salt, password),
         'balance_cents': startingCents,
       });
-      return _open(User(id, email.toLowerCase(), startingCents));
+      return await _open(User(id, email.toLowerCase(), startingCents));
     } on DatabaseException catch (e) {
       if (e.isUniqueConstraintError()) throw const AuthException('Email already registered');
       rethrow;
